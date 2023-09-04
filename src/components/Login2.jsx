@@ -41,7 +41,9 @@ const Login2 = () => {
             <label htmlFor="email">Email</label>
             <input id="inputs" type="text" placeholder="james@ubagroup.com" />
 
-            <input id="submit" type="submit" value="Reset Password" />
+            <Link to="/login3">
+              <input id="submit" type="submit" value="Reset Password" />
+            </Link>
             <div id="signup">
               <Link to="/login"> &lt;&lt;&lt; Back to Login</Link>
             </div>
